@@ -2,7 +2,7 @@
 layout: recipe
 title: "Bakonyi betyárleves gazdagon"
 image: bakonyi-betyarleves-gazdagon.jpg
-tags: [levesek, gombaleves, magyar]
+tags: [levesek, gombaleves, magyar, gyors, vasárnapi ebéd]
 
 ingredients:
 - 50 dkg sertéscomb
@@ -28,7 +28,7 @@ directions:
 - A füstölt szalonnát mikróban kicsit kisütjük (csak, hogy a zsírja kijöjjön).
 - Majd a szalonnát a zsírral együtt a fazékba öntjük, rádobjuk a reszelt hagymát, rá a kockára vágott sertéshúst, és fehéredésig pirítjuk.
 - Ezután oldalra húzzuk a fazekat egy csöppnyit, és rádobjuk a pirospaprikát (azért húzzuk ilyenkor oldalra, hogy a paprika meg ne égjen), fokhagymát, a kockára vágott paradicsomot és zöldpaprikát.
-- Felöntjük vízzel, só, bors és kömény kíséretében az egészet fél puhára főzzük. Majd amikor a hús már majdnem jó, hozzáadjuk a gombát, leveszöldséget és a karikára vágott lángolt kolbászt.
+- Felöntjük vízzel, só, bors és kömény kiséretében az egészet fél puhára főzzük. Majd amikor a hús már majdnem jó, hozzáadjuk a gombát, leveszöldséget és a karikára vágott lángolt kolbászt.
 - Puhára főzünk mindent, majd készítünk egy tejfölös habarást. A lisztet a tejföllel simára keverjük, és behabarjuk.
 - Beledobjuk az összeaprított kaprot, lefedjük, és pár perc múlva tálalható.
 - A csipetkét külön kifőzzük, és leves mellé adjuk, mindenki annyi tésztát tesz, amennyi jól esik.
@@ -38,4 +38,4 @@ A mi családunkban mindenki szereti a levest. Ezt a levest a Vidéki ízében ol
 
 Egy ilyen tartalmas leves mellé már csak valami könnyű édesség kell, semmi más.
 
-*Forrás: [Nosalty](https://www.nosalty.hu/recept/bakonyi-betyarleves-gazdagon "Bakonyi betyárleves gazdagon Nosalty") (6 adag, kb. 45 perc)*
+*Forrás: [Nosalty](https://www.nosalty.hu/recept/bakonyi-betyarleves-gazdagon "Bakonyi betyárleves gazdagon - Nosalty") – Sonce (6 adag, Előkészítés: 15 perc, Főzés: 30 perc)*
